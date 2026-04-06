@@ -6,4 +6,6 @@ ado_repository_name: "MigrateFromADORepo"
 # Update these values before running the bootstrap script
 
 ado_url: "https://dev.azure.com/vysh-org"  # e.g ""
+github_org: "migrationad"
+target_github_repo_name: "migrated-repo"
 
